@@ -1,4 +1,4 @@
-# Hi, I'm Abodunrin Oketade 👋
+# Hi, I'm Richard Oketade 👋
 
 ### Business Intelligence Analyst | Commercial, Revenue & Operational Analytics
 
