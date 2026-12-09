@@ -1,6 +1,6 @@
 # Hi, I'm Richard Oketade 👋
 
-### Business Intelligence Analyst | Commercial, Revenue & Operational Analytics
+### Business Intelligence & Data Analyst | Commercial, Revenue & Operational Analytics
 
 I turn complex business data into insights that business teams can act on. I bridge the gap between what the data is telling the business and what the business needs to do using Power BI, SQL, customer analytics, and commercial performance analysis to uncover opportunities, diagnose performance gaps, and drive better decisions.
 
